@@ -1,0 +1,99 @@
+{
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          }
+        ]
+      }
+    ]
+  },
+  "domains": [
+    {
+      "name": "www.woodlandsgutterpros.shop",
+      "apexName": "woodlandsgutterpros.shop",
+      "redirect": "woodlandsgutterpros.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "woodlandsgutterpros.shop",
+      "apexName": "woodlandsgutterpros.shop",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/about/index.html",
+    "/apple-touch-icon.png",
+    "/areas/alden-bridge/index.html",
+    "/areas/cochran-s-crossing/index.html",
+    "/areas/college-park/index.html",
+    "/areas/conroe/index.html",
+    "/areas/creekside-park/index.html",
+    "/areas/grogan-s-mill/index.html",
+    "/areas/index.html",
+    "/areas/indian-springs/index.html",
+    "/areas/magnolia/index.html",
+    "/areas/oak-ridge-north/index.html",
+    "/areas/panther-creek/index.html",
+    "/areas/shenandoah/index.html",
+    "/areas/spring/index.html",
+    "/areas/stagecoach/index.html",
+    "/areas/sterling-ridge/index.html",
+    "/areas/town-center-hughes-landing/index.html",
+    "/assets/barlow-condensed.woff2",
+    "/assets/detail-1600.webp",
+    "/assets/detail-640.webp",
+    "/assets/detail-960.webp",
+    "/assets/detail.jpg",
+    "/assets/favicon-512.png",
+    "/assets/hero-1280.webp",
+    "/assets/hero-640.webp",
+    "/assets/hero-960.webp",
+    "/assets/hero.jpg",
+    "/assets/logo.svg",
+    "/assets/site.css",
+    "/assets/site.js",
+    "/assets/source-sans.woff2",
+    "/contact/index.html",
+    "/favicon-192.png",
+    "/favicon-96.png",
+    "/favicon.ico",
+    "/index.html",
+    "/privacy/index.html",
+    "/robots.txt",
+    "/seo-manifest.json",
+    "/services/5-inch-gutters/index.html",
+    "/services/6-inch-gutters/index.html",
+    "/services/commercial-gutters/index.html",
+    "/services/downspouts/index.html",
+    "/services/gutter-cleaning/index.html",
+    "/services/gutter-guards/index.html",
+    "/services/gutter-installation/index.html",
+    "/services/gutter-repair/index.html",
+    "/services/gutter-replacement/index.html",
+    "/services/index.html",
+    "/services/residential-gutters/index.html",
+    "/services/seamless-gutters/index.html",
+    "/site-config.json",
+    "/sitemap.css",
+    "/sitemap.xml",
+    "/sitemap/index.html"
+  ]
+}
