@@ -1,76 +1,13 @@
-const toggle = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.navigation');
-toggle?.addEventListener('click', () => {
-  const open = toggle.getAttribute('aria-expanded') !== 'true';
-  toggle.setAttribute('aria-expanded', String(open));
-  toggle.textContent = open ? 'Close' : 'Menu';
-  navigation.classList.toggle('open', open);
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
-    toggle.click();
-    toggle.focus();
-  }
-});
-const video = document.querySelector('.hero video');
-const control = document.querySelector('.media-control');
-const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let userPaused = false;
-const connection = navigator.connection;
-let startScheduled = false;
-function prefersLessData() {
-  return connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '');
-}
-function showVideoState(playing) {
-  control.innerHTML = playing
-    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3"/></svg>'
-    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg>';
-  control.setAttribute('aria-label', playing ? 'Pause background video' : 'Play background video');
-}
-function attachVideo() {
-  if (!video || !control) return;
-  if (motion.matches) {
-    video.pause();
-    video.removeAttribute('src');
-    video.load();
-    control.hidden = true;
-    return;
-  }
-  video.muted = true;
-  video.poster = document.querySelector('.hero-media img')?.currentSrc || '';
-  if (!video.getAttribute('src')) video.src = video.dataset.src;
-  control.hidden = false;
-  if (!document.hidden && !userPaused) video.play().catch(() => { showVideoState(false); });
-}
-function scheduleVideo() {
-  if (!video || !control) return;
-  if (motion.matches) { attachVideo(); return; }
-  // Data-saving visitors keep the poster until they choose Play.
-  if (prefersLessData()) { control.hidden = false; showVideoState(false); return; }
-  if (startScheduled) return;
-  startScheduled = true;
-  const start = () => {
-    startScheduled = false;
-    if (!motion.matches && !prefersLessData()) attachVideo();
-  };
-  const idle = () => {
-    if ('requestIdleCallback' in window) requestIdleCallback(start, { timeout: 1500 });
-    else setTimeout(start, 100);
-  };
-  if (document.readyState === 'complete') idle();
-  else window.addEventListener('load', idle, { once: true });
-}
-if (video && control) {
-  scheduleVideo();
-  motion.addEventListener('change', scheduleVideo);
-  control.addEventListener('click', () => {
-    if (video.paused) { userPaused = false; attachVideo(); }
-    else { userPaused = true; video.pause(); }
-  });
-  video.addEventListener('play', () => { showVideoState(true); });
-  video.addEventListener('pause', () => { showVideoState(false); });
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) video.pause();
-    else if (!userPaused && !motion.matches && video.getAttribute('src')) video.play().catch(() => {});
-  });
-}
+
+const t=document.querySelector('.nav-toggle'),n=document.querySelector('.site-nav');
+t&&t.addEventListener('click',()=>{const o=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',o);n.classList.toggle('open',o);t.textContent=o?'Close':'Menu'});
+document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
+const tabs=[...document.querySelectorAll('.sel-tabs button')];
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>{x.setAttribute('aria-selected',x===b);document.getElementById(x.getAttribute('aria-controls')).hidden=x!==b})}));
+const f=document.querySelector('form[data-booking]');
+if(f){f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.form-msg'),b=f.querySelector('button');b.disabled=true;
+ try{const r=await fetch('/api/booking',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+ const j=await r.json().catch(()=>({}));m.className='form-msg show';
+ if(r.ok&&j.ok){m.textContent='Got it. We will call you to confirm the visit.';f.reset()}else{m.textContent=j.error||'That did not go through. Please call us instead.';b.disabled=false}
+ }catch(x){m.className='form-msg show';m.textContent='That did not go through. Please call us instead.';b.disabled=false}});
+ const d=f.querySelector('input[type=date]');if(d){const x=new Date();x.setDate(x.getDate()+1);d.min=x.toISOString().slice(0,10)}}
