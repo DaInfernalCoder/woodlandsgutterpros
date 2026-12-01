@@ -27,6 +27,8 @@ for slug,d in DATA.items():
  d['biz']=biz; d['base']='https://'+slug+'.shop'; base=d['base']; name=biz['name']; phone=biz['telephone']; display=d['phone']
  brand_node=home.select_one('header .brand')
  if brand_node.find('small'):brand_node.find('small').insert_before(' ')
+ brand_node.attrs.pop('aria-label',None)
+ if brand_node.find('svg'):brand_node.find('svg')['aria-hidden']='true'
  brand=str(brand_node)
  cta=f'<div class="seo-actions"><a class="btn btn-call" href="tel:{phone}">Call {display}</a><a class="btn btn-book" href="/booking">Book online</a></div>'
  header=f'<header class="site-header"><div class="wrap header-inner">{brand}<nav class="site-nav" id="site-nav" aria-label="Main"><a href="/services/">Services</a><a href="/locations/">Locations</a><a href="/blog/">Blog</a><a class="btn btn-book" href="/booking">Book online</a><a class="btn btn-call" href="tel:{phone}">Call {display}</a></nav><button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button></div></header>'
