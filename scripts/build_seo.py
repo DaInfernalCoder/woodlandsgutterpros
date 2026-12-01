@@ -25,7 +25,9 @@ for slug,d in DATA.items():
  home=BS((original/'index.html').read_text(),'html.parser')
  biz=json.loads(home.find('script',type='application/ld+json').string)
  d['biz']=biz; d['base']='https://'+slug+'.shop'; base=d['base']; name=biz['name']; phone=biz['telephone']; display=d['phone']
- brand=str(home.select_one('header .brand'))
+ brand_node=home.select_one('header .brand')
+ if brand_node.find('small'):brand_node.find('small').insert_before(' ')
+ brand=str(brand_node)
  cta=f'<div class="seo-actions"><a class="btn btn-call" href="tel:{phone}">Call {display}</a><a class="btn btn-book" href="/booking">Book online</a></div>'
  header=f'<header class="site-header"><div class="wrap header-inner">{brand}<nav class="site-nav" id="site-nav" aria-label="Main"><a href="/services/">Services</a><a href="/locations/">Locations</a><a href="/blog/">Blog</a><a class="btn btn-book" href="/booking">Book online</a><a class="btn btn-call" href="tel:{phone}">Call {display}</a></nav><button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button></div></header>'
  footer=f'<footer class="site-footer seo-footer"><div class="wrap seo-footer-grid"><div><p><strong>{E(name)}</strong></p><address>{E(d["address"])}</address>{cta}</div><nav aria-label="Information"><a href="/about/">About</a><a href="/reviews/">Reviews</a><a href="/gallery/">Gallery</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/sitemap/">Sitemap</a></nav><nav aria-label="Gutter services">'+''.join(f'<a href="/services/{s}/">{NAMES[s]}</a>' for s in CORE)+'</nav></div></footer>'+f'<nav class="mobile-bar" aria-label="Contact"><a href="tel:{phone}">Call now</a><a href="/booking">Book online</a></nav>'
