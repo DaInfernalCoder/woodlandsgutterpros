@@ -1,9 +1,15 @@
 # Woodlands Gutter Pros
 
-Dependency-free gutter service website.
+Static site hosted on its existing Cloudflare Worker. Pushes to main deploy through `.github/workflows/deploy.yml`. Vercel remains available for rollback.
 
-Run `python3 -m http.server 8000` here for local preview.
+## Editorial source
 
-Generated from the portfolio gutter launch workspace. Public contact values are in `site-config.json`; launch_ready controls website indexing and requires the confirmed public phone plus completed page QA. The owner requested prompt crawl discoverability. Confirmed addresses and a gutter booking URL remain required to finish the GMB setup packs and online booking flow.
+Edit `seo/content.json`, then run `python3 scripts/build_seo.py` (requires the version of Beautiful Soup in `scripts/requirements.txt`). `seo/original` preserves the source used to retain the original design and consolidate old service content. Generated output is safe to rebuild.
 
-Photography is illustrative licensed stock, not a business portfolio. See SOURCES.txt.
+- 29 canonical pages, including three service guides, three detailed locations with nine nested service pages, and three blog articles.
+- Old service and area URLs have explicit permanent redirects in `policy.json`.
+- Both call and `/booking` paths remain available. The booking page is owned by the existing scheduler Worker.
+- `seo/keyword-map.md` records page intents and redirects; `seo/REPORT.md` records live validation.
+- `seo`, `scripts`, private business setup material and provider metadata are excluded from public assets.
+
+The dates of these changed pages are December 1, 2026. Photo source and license records are in `seo/photo-sources.md`; sourced photos are not represented as completed business projects.

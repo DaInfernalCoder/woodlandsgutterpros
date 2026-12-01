@@ -7,18 +7,388 @@
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
           },
           {
             "key": "Referrer-Policy",
             "value": "strict-origin-when-cross-origin"
           },
           {
-            "key": "X-Frame-Options",
-            "value": "SAMEORIGIN"
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
           }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/services/gutter-guards/",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards/index.html",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/index.html",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/index.html",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/index.html",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/index.html",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/index.html",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alden-bridge/",
+        "destination": "/locations/#alden-bridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alden-bridge",
+        "destination": "/locations/#alden-bridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alden-bridge/index.html",
+        "destination": "/locations/#alden-bridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cochran-s-crossing/",
+        "destination": "/locations/#cochran-s-crossing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cochran-s-crossing",
+        "destination": "/locations/#cochran-s-crossing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cochran-s-crossing/index.html",
+        "destination": "/locations/#cochran-s-crossing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/college-park/",
+        "destination": "/locations/#college-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/college-park",
+        "destination": "/locations/#college-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/college-park/index.html",
+        "destination": "/locations/#college-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/conroe/",
+        "destination": "/locations/#conroe",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/conroe",
+        "destination": "/locations/#conroe",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/conroe/index.html",
+        "destination": "/locations/#conroe",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/creekside-park/",
+        "destination": "/locations/#creekside-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/creekside-park",
+        "destination": "/locations/#creekside-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/creekside-park/index.html",
+        "destination": "/locations/#creekside-park",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/grogan-s-mill/",
+        "destination": "/locations/#grogan-s-mill",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/grogan-s-mill",
+        "destination": "/locations/#grogan-s-mill",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/grogan-s-mill/index.html",
+        "destination": "/locations/#grogan-s-mill",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/indian-springs/",
+        "destination": "/locations/#indian-springs",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/indian-springs",
+        "destination": "/locations/#indian-springs",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/indian-springs/index.html",
+        "destination": "/locations/#indian-springs",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/magnolia/",
+        "destination": "/locations/#magnolia",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/magnolia",
+        "destination": "/locations/#magnolia",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/magnolia/index.html",
+        "destination": "/locations/#magnolia",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/oak-ridge-north/",
+        "destination": "/locations/oak-ridge-north/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/oak-ridge-north",
+        "destination": "/locations/oak-ridge-north/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/oak-ridge-north/index.html",
+        "destination": "/locations/oak-ridge-north/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/panther-creek/",
+        "destination": "/locations/#panther-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/panther-creek",
+        "destination": "/locations/#panther-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/panther-creek/index.html",
+        "destination": "/locations/#panther-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shenandoah/",
+        "destination": "/locations/shenandoah/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shenandoah",
+        "destination": "/locations/shenandoah/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shenandoah/index.html",
+        "destination": "/locations/shenandoah/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/spring/",
+        "destination": "/locations/#spring",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/spring",
+        "destination": "/locations/#spring",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/spring/index.html",
+        "destination": "/locations/#spring",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stagecoach/",
+        "destination": "/locations/#stagecoach",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stagecoach",
+        "destination": "/locations/#stagecoach",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stagecoach/index.html",
+        "destination": "/locations/#stagecoach",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sterling-ridge/",
+        "destination": "/locations/#sterling-ridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sterling-ridge",
+        "destination": "/locations/#sterling-ridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sterling-ridge/index.html",
+        "destination": "/locations/#sterling-ridge",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/town-center-hughes-landing/",
+        "destination": "/locations/#town-center-hughes-landing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/town-center-hughes-landing",
+        "destination": "/locations/#town-center-hughes-landing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/town-center-hughes-landing/index.html",
+        "destination": "/locations/#town-center-hughes-landing",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/index.html",
+        "destination": "/locations/",
+        "statusCode": 301
       }
     ]
   },
@@ -40,23 +410,8 @@
   ],
   "files": [
     "/about/index.html",
+    "/af619433a2cf00cdfa16c4cb4dc785e8.txt",
     "/apple-touch-icon.png",
-    "/areas/alden-bridge/index.html",
-    "/areas/cochran-s-crossing/index.html",
-    "/areas/college-park/index.html",
-    "/areas/conroe/index.html",
-    "/areas/creekside-park/index.html",
-    "/areas/grogan-s-mill/index.html",
-    "/areas/index.html",
-    "/areas/indian-springs/index.html",
-    "/areas/magnolia/index.html",
-    "/areas/oak-ridge-north/index.html",
-    "/areas/panther-creek/index.html",
-    "/areas/shenandoah/index.html",
-    "/areas/spring/index.html",
-    "/areas/stagecoach/index.html",
-    "/areas/sterling-ridge/index.html",
-    "/areas/town-center-hughes-landing/index.html",
     "/assets/canopy-1200.webp",
     "/assets/canopy-640.webp",
     "/assets/canopy.jpg",
@@ -73,28 +428,41 @@
     "/assets/rain-1200.webp",
     "/assets/rain-640.webp",
     "/assets/rain.jpg",
+    "/assets/seo.css",
     "/assets/site.css",
     "/assets/site.js",
+    "/blog/choosing-gutter-guards-wooded-home/index.html",
+    "/blog/index.html",
+    "/blog/pine-needles-gutter-maintenance/index.html",
+    "/blog/prepare-exterior-gutter-changes/index.html",
     "/contact/index.html",
+    "/faq/index.html",
     "/favicon-192.png",
     "/favicon-96.png",
     "/favicon.ico",
+    "/gallery/index.html",
     "/index.html",
+    "/llms.txt",
+    "/locations/index.html",
+    "/locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/index.html",
+    "/locations/oak-ridge-north/gutter-installation-oak-ridge-north/index.html",
+    "/locations/oak-ridge-north/gutter-repair-oak-ridge-north/index.html",
+    "/locations/oak-ridge-north/index.html",
+    "/locations/shenandoah/gutter-cleaning-shenandoah/index.html",
+    "/locations/shenandoah/gutter-installation-shenandoah/index.html",
+    "/locations/shenandoah/gutter-repair-shenandoah/index.html",
+    "/locations/shenandoah/index.html",
+    "/locations/the-woodlands/gutter-cleaning-the-woodlands/index.html",
+    "/locations/the-woodlands/gutter-installation-the-woodlands/index.html",
+    "/locations/the-woodlands/gutter-repair-the-woodlands/index.html",
+    "/locations/the-woodlands/index.html",
     "/privacy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/services/5-inch-gutters/index.html",
-    "/services/6-inch-gutters/index.html",
-    "/services/commercial-gutters/index.html",
-    "/services/downspouts/index.html",
     "/services/gutter-cleaning/index.html",
-    "/services/gutter-guards/index.html",
     "/services/gutter-installation/index.html",
     "/services/gutter-repair/index.html",
-    "/services/gutter-replacement/index.html",
     "/services/index.html",
-    "/services/residential-gutters/index.html",
-    "/services/seamless-gutters/index.html",
-    "/site-config.json",
     "/sitemap.xml",
     "/sitemap/index.html"
   ]

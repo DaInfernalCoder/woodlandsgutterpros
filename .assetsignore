@@ -22,3 +22,6 @@ markdown.mjs
 /.env.local
 /.DS_Store
 /assets/logo-1200.png
+/seo
+/scripts
+/site-config.json
