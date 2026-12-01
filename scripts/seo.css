@@ -13,3 +13,5 @@
 
 /* Darker moss for small labels on the pale background. */
 :root{--moss2:#49631C}
+
+.dark2 .kicker{color:var(--moss)}
