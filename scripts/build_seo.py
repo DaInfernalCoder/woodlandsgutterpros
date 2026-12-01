@@ -17,7 +17,8 @@ def sections(text):
   lines=part.split('\n',1)
   out+='<section><h2>'+E(lines[0].removeprefix('## '))+'</h2>'+paras(lines[1] if len(lines)>1 else '')+'</section>'
  return out
-DATA={PROJECT.name:json.loads((PROJECT/'seo/content.json').read_text())}
+CONFIG=json.loads((PROJECT/'seo/content.json').read_text())
+DATA={CONFIG['domain_slug']:CONFIG}
 for slug,d in DATA.items():
  p=PROJECT; original=PROJECT/'seo/original'
  if not original.exists(): shutil.copytree(p,original,ignore=shutil.ignore_patterns('.git','.wrangler','node_modules'))
@@ -206,7 +207,9 @@ for slug,d in DATA.items():
  key=hashlib.sha256((slug+'-indexnow-2026-12-01').encode()).hexdigest()[:32];(p/(key+'.txt')).write_text(key)
  (p/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+E(base+u)+'</loc><lastmod>'+TODAY+'</lastmod></url>' for u in pages)+'</urlset>')
  policy=json.loads((p/'policy.json').read_text());policy['config']['redirects']=[{'source':variant,'destination':dest,'statusCode':301} for src,dest in redirects.items() for variant in [src,src.rstrip('/'),src+'index.html']];policy['config']['headers']=[{'source':'/(.*)','headers':[{'key':k,'value':v} for k,v in {'Strict-Transport-Security':'max-age=31536000; includeSubDomains','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"}.items()]}]
- policy['files']=sorted('/'+str(f.relative_to(p)) for f in p.rglob('*') if f.is_file() and not any(x.startswith('.') for x in f.relative_to(p).parts) and not any(x in ['seo','scripts','node_modules'] for x in f.relative_to(p).parts) and f.suffix in ['.html','.css','.js','.svg','.png','.jpg','.webp','.ico','.xml','.txt','.woff2','.mp4'])
+ public_pages={('/'+u.strip('/')+'/index.html').replace('//','/') if u!='/' else '/index.html' for u in pages}
+ public_root={'robots.txt','llms.txt','sitemap.xml','favicon.ico','apple-touch-icon.png','favicon-96.png','favicon-192.png',key+'.txt'}
+ policy['files']=sorted(public_pages | {'/'+str(f.relative_to(p)) for f in (p/'assets').rglob('*') if f.is_file()} | {'/'+n for n in public_root if (p/n).is_file()})
  (p/'policy.json').write_text(json.dumps(policy,indent=2))
  ai=(p/'.assetsignore').read_text();ai+='\n/seo\n/scripts\n/site-config.json\n/README.md\n';(p/'.assetsignore').write_text('\n'.join(dict.fromkeys(x for x in ai.splitlines() if x.strip()))+'\n')
  css=':root{--seo-call-text:'+('#fff' if slug=='sugarlandgutterpros' else '#0F2218' if slug=='woodlandsgutterpros' else '#18242E')+'}\n'+(PROJECT/'scripts/seo.css').read_text();(p/'assets/seo.css').write_text(css)
