@@ -1,0 +1,23 @@
+{
+  "http://woodlandsgutterpros.shop/": [
+    301,
+    "https://woodlandsgutterpros.shop/?seo-check=1"
+  ],
+  "http://www.woodlandsgutterpros.shop/": [
+    301,
+    "https://woodlandsgutterpros.shop/?seo-check=1"
+  ],
+  "https://www.woodlandsgutterpros.shop/": [
+    301,
+    "https://woodlandsgutterpros.shop/?seo-check=1"
+  ],
+  "booking": {
+    "status": 200,
+    "h1": [
+      "Woodlands Gutter Pros"
+    ]
+  },
+  "pages": 29,
+  "redirects": 24,
+  "errors": []
+}

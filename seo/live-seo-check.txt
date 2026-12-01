@@ -1,0 +1,49 @@
+
+SEO check: https://woodlandsgutterpros.shop  pages crawled: 29
+warn [sitemap] all lastmod identical
+warn [content] /about/ thin (266 words)
+warn [content] /contact/ thin (214 words)
+warn [content] /reviews/ thin (294 words)
+warn [content] /privacy/ thin (129 words)
+warn [content] /sitemap/ thin (244 words)
+warn [cannibal] /services/gutter-cleaning/ vs /sitemap/ share 47% phrases
+warn [cannibal] /services/gutter-installation/ vs /sitemap/ share 46% phrases
+warn [cannibal] /services/gutter-repair/ vs /sitemap/ share 47% phrases
+warn [cannibal] /locations/the-woodlands/gutter-cleaning-the-woodlands/ vs /locations/the-woodlands/gutter-installation-the-woodlands/ share 49% phrases
+warn [cannibal] /locations/the-woodlands/gutter-cleaning-the-woodlands/ vs /locations/the-woodlands/gutter-repair-the-woodlands/ share 49% phrases
+warn [cannibal] /locations/the-woodlands/gutter-cleaning-the-woodlands/ vs /locations/shenandoah/gutter-cleaning-shenandoah/ share 42% phrases
+warn [cannibal] /locations/the-woodlands/gutter-cleaning-the-woodlands/ vs /locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/the-woodlands/gutter-cleaning-the-woodlands/ vs /sitemap/ share 43% phrases
+warn [cannibal] /locations/the-woodlands/gutter-installation-the-woodlands/ vs /locations/the-woodlands/gutter-repair-the-woodlands/ share 50% phrases
+warn [cannibal] /locations/the-woodlands/gutter-installation-the-woodlands/ vs /locations/shenandoah/gutter-installation-shenandoah/ share 43% phrases
+warn [cannibal] /locations/the-woodlands/gutter-installation-the-woodlands/ vs /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/the-woodlands/gutter-installation-the-woodlands/ vs /sitemap/ share 43% phrases
+warn [cannibal] /locations/the-woodlands/gutter-repair-the-woodlands/ vs /locations/shenandoah/gutter-repair-shenandoah/ share 41% phrases
+warn [cannibal] /locations/the-woodlands/gutter-repair-the-woodlands/ vs /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/the-woodlands/gutter-repair-the-woodlands/ vs /sitemap/ share 42% phrases
+warn [cannibal] /locations/shenandoah/ vs /locations/shenandoah/gutter-cleaning-shenandoah/ share 41% phrases
+warn [cannibal] /locations/shenandoah/ vs /locations/shenandoah/gutter-installation-shenandoah/ share 42% phrases
+warn [cannibal] /locations/shenandoah/ vs /locations/shenandoah/gutter-repair-shenandoah/ share 42% phrases
+warn [cannibal] /locations/shenandoah/gutter-cleaning-shenandoah/ vs /locations/shenandoah/gutter-installation-shenandoah/ share 50% phrases
+warn [cannibal] /locations/shenandoah/gutter-cleaning-shenandoah/ vs /locations/shenandoah/gutter-repair-shenandoah/ share 49% phrases
+warn [cannibal] /locations/shenandoah/gutter-cleaning-shenandoah/ vs /locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/shenandoah/gutter-cleaning-shenandoah/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/shenandoah/gutter-installation-shenandoah/ vs /locations/shenandoah/gutter-repair-shenandoah/ share 50% phrases
+warn [cannibal] /locations/shenandoah/gutter-installation-shenandoah/ vs /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/shenandoah/gutter-installation-shenandoah/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/shenandoah/gutter-repair-shenandoah/ vs /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ share 42% phrases
+warn [cannibal] /locations/shenandoah/gutter-repair-shenandoah/ vs /sitemap/ share 40% phrases
+warn [cannibal] /locations/oak-ridge-north/ vs /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ share 41% phrases
+warn [cannibal] /locations/oak-ridge-north/ vs /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ share 41% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/ vs /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ share 49% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/ vs /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ share 49% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-cleaning-oak-ridge-north/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ vs /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ share 49% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-installation-oak-ridge-north/ vs /sitemap/ share 40% phrases
+warn [cannibal] /locations/oak-ridge-north/gutter-repair-oak-ridge-north/ vs /sitemap/ share 40% phrases
+warn [cannibal] /blog/pine-needles-gutter-maintenance/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/choosing-gutter-guards-wooded-home/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/prepare-exterior-gutter-changes/ vs /sitemap/ share 40% phrases
+warn [cannibal] /services/ vs /sitemap/ share 40% phrases
+
+0 BLOCK failures, 45 warnings

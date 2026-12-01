@@ -1,6 +1,6 @@
-# Retained photography sources
+# Original site photography
 
-Existing original-site Pexels photography; source image IDs retained from the business pack. The images are not evidence of this business’s jobs, staff or customers.
+Existing site photographs are sourced Pexels stock, not evidence of this business’s projects or staff.
 
 License: https://www.pexels.com/license/
 
@@ -9,4 +9,4 @@ License: https://www.pexels.com/license/
 - https://www.pexels.com/photo/29043188/
 - https://www.pexels.com/photo/30248893/
 
-Fonts: existing Google Fonts, under the respective open font licenses. Existing brand logos and diagrams retained.
+Original brand logo, diagrams, palette and type pairing preserved. Existing Google Fonts use their respective open font licenses.

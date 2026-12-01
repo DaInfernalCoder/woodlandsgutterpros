@@ -32,6 +32,7 @@ for slug,d in DATA.items():
  def links(items): return '<ul class="seo-links">'+''.join(f'<li><a href="{E(url)}">{E(label)}</a></li>' for url,label in items)+'</ul>'
  def add(path,title,desc,body,kind='WebPage',extra=None,h1=None):
   h1=h1 or title
+  for before,after in d.get('copy_edits',{}).items():body=body.replace(E(before),E(after))
   desc=re.sub(r'\s+', ' ', desc).strip()
   if len(desc)<150:desc+=' Read practical guidance and arrange your gutter service visit.'
   if len(desc)>160:desc=desc[:159].rsplit(' ',1)[0].rstrip('.,;:')+'…'
